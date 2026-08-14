@@ -114,18 +114,24 @@
     text-transform:none;
     letter-spacing:0.02em;
   }
-  @media (max-width:560px){
-    .nav-inner{padding:10px 16px;gap:8px;}
-    .brand-logo{height:40px;}
-    .brand{font-size:15px;gap:8px;}
-    .btn-call{padding:8px 10px;font-size:11px;}
-  }
-  @media (max-width:400px){
+  @media (max-width:640px){
+    .nav-inner{padding:10px 14px;gap:6px;}
+    .brand-logo{height:34px;}
+    .brand{font-size:13px;gap:6px;}
     .brand .sub{display:none;}
+    .btn-call{padding:8px 10px;font-size:11px;}
     .btn-call span.call-text{display:none;}
     .btn-call span.call-icon{display:inline;}
+    .nav-toggle{width:34px;height:34px;}
   }
-  .btn-call span.call-icon{display:none;}
+  @media (max-width:340px){
+    .brand-text{
+      white-space:normal;
+      overflow:visible;
+      text-overflow:clip;
+      line-height:1.15;
+    }
+  }
   nav ul{
     list-style:none;
     display:flex;
@@ -174,6 +180,7 @@
     white-space:nowrap;
   }
   .btn-call:hover{background:var(--amber-400);transform:translateY(-1px);}
+  .btn-call span.call-icon{display:none;}
   .menu-links{display:flex;list-style:none;}
 
   .nav-toggle{
@@ -591,11 +598,11 @@
     border:1px solid var(--steel-700);
     background:var(--asphalt-950);
     padding:24px;
-    overflow-x:auto;
   }
   .route-svg-wrap svg{
     display:block;
-    min-width:420px;
+    width:100%;
+    height:auto;
   }
   .route-svg-wrap.radar{
     background:radial-gradient(circle at 50% 50%, rgba(52,84,209,0.08) 0%, var(--asphalt-950) 68%);
@@ -816,12 +823,13 @@
   .phone-big{
     font-family:var(--font-mono);
     font-weight:700;
-    font-size:clamp(30px,4vw,44px);
+    font-size:clamp(26px,7vw,44px);
     color:var(--amber-500);
     letter-spacing:0.01em;
     display:inline-block;
     margin:8px 0 28px;
     transition:color 0.2s;
+    white-space:nowrap;
   }
   .phone-big:hover{color:var(--amber-400);}
   .contact-cta-row{
@@ -1220,15 +1228,15 @@
             <text x="250" y="398" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">Manning</text>
 
             <text x="75" y="234" text-anchor="middle" fill="#87879c" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">W</text>
-            <text x="100" y="183" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">Rainbow Lake</text>
+            <text x="100" y="183" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">Zama City</text>
             <text x="100" y="205" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">Chateh</text>
-            <text x="100" y="255" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">Zama City</text>
+            <text x="100" y="255" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">Rainbow Lake</text>
 
             <text x="425" y="234" text-anchor="middle" fill="#87879c" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1">E</text>
-            <text x="400" y="161" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">Fort Vermilion</text>
-            <text x="400" y="183" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">La Crete</text>
-            <text x="400" y="255" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">Garden River</text>
-            <text x="400" y="277" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">John D'Or Prairie</text>
+            <text x="400" y="161" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">Garden River</text>
+            <text x="400" y="183" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">John D'Or Prairie</text>
+            <text x="400" y="255" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">Fort Vermilion</text>
+            <text x="400" y="277" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11">La Crete</text>
 
             <text x="250" y="252" text-anchor="middle" fill="#c4c4d2" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="0.5">HIGH LEVEL</text>
           </svg>
@@ -1250,11 +1258,11 @@
             <div class="route-dist">NORTH</div>
           </div>
           <div class="route-row">
-            <div class="route-town">Chateh / Rainbow Lake / Zama City</div>
+            <div class="route-town">Zama City / Chateh / Rainbow Lake</div>
             <div class="route-dist">WEST</div>
           </div>
           <div class="route-row">
-            <div class="route-town">Fort Vermilion / La Crete / Garden River / John D'Or Prairie</div>
+            <div class="route-town">Garden River / John D'Or Prairie / Fort Vermilion / La Crete</div>
             <div class="route-dist">EAST</div>
           </div>
           <div class="route-row">
